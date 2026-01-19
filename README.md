@@ -108,4 +108,4 @@ Si hay 100 gastos con 10 fechas únicas, solo se realizan 10 llamadas a la API e
 
 Andres Valdivia
 valdiviapericao.av@gmail.com
-[text](https://www.linkedin.com/in/andresvaldivia11/)
+[LinkedIn](https://www.linkedin.com/in/andresvaldivia11/)
