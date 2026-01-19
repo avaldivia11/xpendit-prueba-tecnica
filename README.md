@@ -18,7 +18,7 @@ Node.js, TypeScript, Jest, csv-parser
 
 1. Clona este repositorio:
    ```bash
-   git clone <URL>
+   git clone git@github.com:avaldivia11/xpendit-prueba-tecnica.git
    cd Xpendit
    ```
 
@@ -104,4 +104,8 @@ Para evitar el problema de N+1 solicitudes a la API de Open Exchange Rates:
 Ejemplo
 Si hay 100 gastos con 10 fechas únicas, solo se realizan 10 llamadas a la API en lugar de 100.
 
-Autor: Andres Valdivia
+## Autor:
+
+Andres Valdivia
+valdiviapericao.av@gmail.com
+[text](https://www.linkedin.com/in/andresvaldivia11/)
