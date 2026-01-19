@@ -7,9 +7,9 @@
 
 ## Desglose de Estados
 
-- **APROBADOS**: 35
-- **PENDIENTES**: 10
-- **RECHAZADOS**: 5
+- **APROBADOS**: 0
+- **PENDIENTES**: 5
+- **RECHAZADOS**: 45
 
 ## Anomalías Detectadas
 
@@ -22,11 +22,60 @@ Se detectaron los siguientes gastos duplicados:
    - Monto: 50 USD
    - Fecha: 2025-10-20
    - Categoría: food
-   - Centro de Costo: sales_team
+   - Centro de Costo: core_engineering
 
 2. **Gasto ID**: g_012
-   - Monto: 50 USD
+
+   - Monto: 120 USD
+   - Fecha: 2025-10-19
+   - Categoría: food
+   - Centro de Costo: core_engineering
+
+3. **Gasto ID**: g_029
+
+   - Monto: 120 USD
+   - Fecha: 2025-09-15
+   - Categoría: food
+   - Centro de Costo: core_engineering
+
+4. **Gasto ID**: g_030
+
+   - Monto: 80 USD
+   - Fecha: 2025-08-15
+   - Categoría: food
+   - Centro de Costo: core_engineering
+
+5. **Gasto ID**: g_035
+
+   - Monto: 70 USD
    - Fecha: 2025-10-20
+   - Categoría: transport
+   - Centro de Costo: marketing
+
+6. **Gasto ID**: g_036
+
+   - Monto: 70 USD
+   - Fecha: 2025-10-20
+   - Categoría: lodging
+   - Centro de Costo: marketing
+
+7. **Gasto ID**: g_038
+
+   - Monto: 150 USD
+   - Fecha: 2025-09-10
+   - Categoría: food
+   - Centro de Costo: sales_team
+
+8. **Gasto ID**: g_043
+
+   - Monto: 90 USD
+   - Fecha: 2025-10-21
+   - Categoría: food
+   - Centro de Costo: sales_team
+
+9. **Gasto ID**: g_044
+   - Monto: 90 USD
+   - Fecha: 2025-10-21
    - Categoría: food
    - Centro de Costo: sales_team
 
@@ -42,10 +91,17 @@ Se detectaron los siguientes gastos con montos negativos:
    - Centro de Costo: finance
 
 2. **Gasto ID**: g_032
+
    - Monto: -90000 CLP
    - Fecha: 2025-10-19
    - Categoría: software
    - Centro de Costo: finance
+
+3. **Gasto ID**: g_033
+   - Monto: -50 USD
+   - Fecha: 2025-10-18
+   - Categoría: food
+   - Centro de Costo: core_engineering
 
 ## Optimización de Llamadas a la API
 
